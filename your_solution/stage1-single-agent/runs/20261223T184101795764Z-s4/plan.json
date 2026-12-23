@@ -1,0 +1,21 @@
+{
+  "scenario_id": "s4",
+  "status": "infeasible",
+  "violated_constraints": [
+    "הטיילה של דנה היא מעל 10 מדרגות",
+    "-budget-_ILS_17000_족.getContext().getLocalCurrencyName()_不够用于所有参与者"
+  ],
+  "question_for_human": "您能否调整预算或允许参与者使用超过10级的楼梯，以使计划可行？",
+  "alternatives": [
+    {
+      "relaxes": [
+        "budget"
+      ]
+    },
+    {
+      "relaxes": [
+        "max_steps"
+      ]
+    }
+  ]
+}

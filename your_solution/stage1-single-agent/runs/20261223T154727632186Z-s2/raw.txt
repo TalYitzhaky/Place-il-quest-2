@@ -1,0 +1,202 @@
+{
+  "scenario_id": "s2",
+  "status": "infeasible",
+  "violated_constraints": [
+    "everyone_travels"
+  ],
+  "question_for_human": "לא ניתן להישקף את כל המטיילים בתoure המתוכנן מכיוון שיש מגבלות בתקציב. יש לIBILITY לאפשר את כל המטיילים או לשנות את התוכנית כדי להישקף את כל המטיילים תוך כדי חישוב מחדש של התקציב.",
+  "alternatives": [
+    {
+      "relaxes": [
+        "everyone_travels"
+      ],
+      "destination": "ETH",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran"
+      ],
+      "transport": [
+        {
+          "transport_id": "T-ETH-F1",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "transport_id": "T-ETH-R1",
+          "date": "2027-03-15",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran"
+          ]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ETH-1",
+          "check_in": "2027-03-11",
+          "check_out": "2027-03-15",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "noa",
+                "dana"
+              ]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "itai",
+                "ran"
+              ]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-11",
+          "items": [
+            {
+              "activity_id": "A-ETH-04",
+              "start": "17:00",
+              "end": "19:00",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran"
+              ]
+            }
+          ]
+        }
+      ],
+      "documents": [],
+      "budget": {
+        "total": 15250,
+        "by_category": {
+          "transport": 1120,
+          "lodging": 7200,
+          "activities": 6930
+        }
+      },
+      "tradeoffs": [
+        {
+          "issue": "Budget",
+          "decision": "Relax 'everyone_travels' to 'noa', 'dana', 'itai', 'ran'",
+          "reason": "The budget is not sufficient to include Yael in the tour."
+        }
+      ]
+    },
+    {
+      "relaxes": [
+        "everyone_travels"
+      ],
+      "destination": "LON",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran"
+      ],
+      "transport": [
+        {
+          "transport_id": "T-LON-F1",
+          "date": "2027-03-11",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "transport_id": "T-LON-R1",
+          "date": "2027-03-15",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran"
+          ]
+        }
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-LON-2",
+          "check_in": "2027-03-11",
+          "check_out": "2027-03-15",
+          "rooms": [
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "noa",
+                "dana"
+              ]
+            },
+            {
+              "room_type": "double",
+              "traveler_ids": [
+                "itai",
+                "ran"
+              ]
+            }
+          ]
+        }
+      ],
+      "days": [
+        {
+          "date": "2027-03-11",
+          "items": [
+            {
+              "activity_id": "A-LON-07",
+              "start": "20:00",
+              "end": "23:30",
+              "traveler_ids": [
+                "noa",
+                "dana",
+                "itai",
+                "ran"
+              ]
+            }
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "doc_id": "DOC-UK-ETA",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran"
+          ]
+        }
+      ],
+      "budget": {
+        "total": 16250,
+        "by_category": {
+          "transport": 1400,
+          "lodging": 7000,
+          "activities": 7250
+        }
+      },
+      "tradeoffs": [
+        {
+          "issue": "Budget",
+          "decision": "Relax 'everyone_travels' to 'noa', 'dana', 'itai', 'ran'",
+          "reason": "The budget is not sufficient to include Yael in the tour."
+        }
+      ]
+    }
+  ]
+}

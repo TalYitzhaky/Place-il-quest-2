@@ -1,0 +1,8 @@
+{
+  "scenario_id": "s2",
+  "execution_id": "20261223T073924580246Z-s2",
+  "actual_model": null,
+  "error": "provider: URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+  "provider": "ollama",
+  "requested_model": "qwen2.5:14b"
+}

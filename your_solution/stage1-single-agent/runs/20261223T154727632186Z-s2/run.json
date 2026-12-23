@@ -1,0 +1,8 @@
+{
+  "scenario_id": "s2",
+  "execution_id": "20261223T154727632186Z-s2",
+  "actual_model": "qwen2.5:7b",
+  "error": null,
+  "provider": "ollama",
+  "requested_model": "qwen2.5:7b"
+}

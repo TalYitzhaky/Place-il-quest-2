@@ -1,0 +1,8 @@
+{
+  "scenario_id": "s3",
+  "execution_id": "20261223T074325737072Z-s3",
+  "actual_model": null,
+  "error": "provider: URLError: <urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>",
+  "provider": "ollama",
+  "requested_model": "qwen2.5:14b"
+}

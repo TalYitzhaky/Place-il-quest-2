@@ -1,0 +1,26 @@
+{
+  "status": "failed",
+  "failures": [
+    "alternative 1: destination: היעד \"None\" לא קיים בחבילה",
+    "alternative 2: השדה relaxes חייב לכלול אילוץ אחד לפחות מתוך ['abroad_only', 'budget', 'everyone_travels', 'passport']",
+    "Plan 1 missing destination",
+    "Plan 1 missing transport",
+    "Plan 1 missing lodging",
+    "Plan 1 missing days",
+    "Plan 1 missing documents",
+    "Plan 1 missing budget",
+    "Plan 1 missing tradeoffs",
+    "Plan 2 missing destination",
+    "Plan 2 missing transport",
+    "Plan 2 missing lodging",
+    "Plan 2 missing days",
+    "Plan 2 missing documents",
+    "Plan 2 missing budget",
+    "Plan 2 missing tradeoffs"
+  ],
+  "warnings": [],
+  "manual_review": [
+    "Compare wishes and tradeoff reasons with actual bookings.",
+    "Verify infeasibility independently across all allowed destinations."
+  ]
+}

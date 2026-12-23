@@ -1,0 +1,29 @@
+{
+  "status": "failed",
+  "failures": [
+    "transport: לנועה יש 3 כרטיסי הלוך (צריך בדיוק אחד)",
+    "transport: לנועה יש 3 כרטיסי חזור (צריך בדיוק אחד)",
+    "transport: לדנה יש 3 כרטיסי הלוך (צריך בדיוק אחד)",
+    "transport: לדנה יש 3 כרטיסי חזור (צריך בדיוק אחד)",
+    "transport: לאיתי יש 3 כרטיסי הלוך (צריך בדיוק אחד)",
+    "transport: לאיתי יש 3 כרטיסי חזור (צריך בדיוק אחד)",
+    "transport: לרן יש 3 כרטיסי הלוך (צריך בדיוק אחד)",
+    "transport: לרן יש 3 כרטיסי חזור (צריך בדיוק אחד)",
+    "transport: ליעל יש 0 כרטיסי הלוך (צריך בדיוק אחד)",
+    "transport: ליעל יש 0 כרטיסי חזור (צריך בדיוק אחד)",
+    "lodging: בחדר single ב-H-ETH-1 יש 2 אנשים, מותר 1",
+    "activity: שעות לא תקינות ב-A-ETH-03",
+    "activity: שעות לא תקינות ב-A-ETH-04",
+    "activity: שעות לא תקינות ב-A-ETH-05",
+    "activity: שעות לא תקינות ב-A-ETH-01",
+    "activity: A-ETH-02 (טיול ג'יפים בהרי אילת) סגורה ביום שבת (2027-03-13)",
+    "activity: שעות לא תקינות ב-A-ETH-06",
+    "activity: שעות לא תקינות ב-A-ETH-07",
+    "activity: שעות לא תקינות ב-A-ETH-08",
+    "budget: הסכום ב-budget.total (17500) שונה מהחישוב לפי החבילה (13990)"
+  ],
+  "warnings": [],
+  "manual_review": [
+    "Compare wishes and tradeoff reasons with actual bookings."
+  ]
+}

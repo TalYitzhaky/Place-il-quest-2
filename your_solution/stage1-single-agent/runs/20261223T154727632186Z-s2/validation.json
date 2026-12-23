@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "failures": [
+    "alternative 1: budget: הסכום ב-budget.total (15250) שונה מהחישוב לפי החבילה (9920)",
+    "alternative 2: steps: דנה לא יכולה/יכול לעלות 18 מדרגות ב-H-LON-2 (מקסימום 10)",
+    "alternative 2: activity: A-LON-07 פתוחה 19:30-22:30 ביום חמישי, והתוכנית 20:00-23:30",
+    "alternative 2: budget: הסכום ב-budget.total (16250) שונה מהחישוב לפי החבילה (20980)",
+    "alternative 2: budget: העלות 20980 חורגת מהתקציב 17500",
+    "alternative 2: budget: העלות האישית של רן (5245) חורגת מהתקרה שלו/ה (3200)",
+    "Plan 1 incomplete tradeoff",
+    "Plan 2 incomplete tradeoff"
+  ],
+  "warnings": [],
+  "manual_review": [
+    "Compare wishes and tradeoff reasons with actual bookings.",
+    "Verify infeasibility independently across all allowed destinations."
+  ]
+}
