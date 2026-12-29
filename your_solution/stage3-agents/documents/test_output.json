@@ -1,0 +1,56 @@
+{
+  "agent": "documents",
+  "request_id": "test-documents",
+  "candidate_id": "ATH-a",
+  "plan_version": 0,
+  "status": "rejected",
+  "findings": [
+    {
+      "task": "analyze",
+      "destination": "ATH",
+      "results": {
+        "required_expiry": "2027-06-11",
+        "fees_per_person": {},
+        "documents": {},
+        "services": {
+          "outbound": [
+            "T-ATH-F1",
+            "T-ATH-F2"
+          ],
+          "return": [
+            "T-ATH-R1",
+            "T-ATH-R2"
+          ]
+        }
+      }
+    },
+    {
+      "model": "qwen2.5:7b",
+      "priority": 0
+    }
+  ],
+  "violations": [
+    {
+      "constraint_type": "passport",
+      "traveler_ids": [
+        "yael"
+      ],
+      "affected_item_ids": [],
+      "reason": "Passport expires too early",
+      "evidence": [
+        {
+          "destination": "ATH",
+          "required": "2027-06-11",
+          "actual": "2027-05-20"
+        }
+      ],
+      "suggested_resolution": "Change destination or request verified renewal"
+    }
+  ],
+  "recommendations": [
+    "Change destination or request verified renewal",
+    "Consider another eligible city before asking for renewal",
+    "Ask for proof of renewal before reconsidering this destination"
+  ],
+  "proposal": null
+}

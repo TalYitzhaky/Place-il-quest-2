@@ -1,0 +1,21 @@
+{
+  "agent": "budget",
+  "request_id": "test-budget",
+  "scenario_id": "s4",
+  "candidate_id": "LON-a",
+  "plan_version": 0,
+  "round": 1,
+  "task": "analyze",
+  "input_refs": [
+    "scenario",
+    "rules",
+    "transport",
+    "hotels",
+    "activities"
+  ],
+  "destination": "LON",
+  "relaxes": [],
+  "feedback": [],
+  "plan": null,
+  "context": {}
+}

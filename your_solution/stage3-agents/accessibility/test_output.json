@@ -1,0 +1,236 @@
+{
+  "agent": "accessibility",
+  "request_id": "test-accessibility",
+  "candidate_id": "ETH-a",
+  "plan_version": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "task": "review",
+      "destination": "ETH",
+      "results": {
+        "eligible": {
+          "noa": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "dana": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "itai": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "ran": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "yael": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ]
+        },
+        "limits": {
+          "noa": null,
+          "dana": 10,
+          "itai": null,
+          "ran": null,
+          "yael": null
+        }
+      }
+    },
+    {
+      "model": "qwen2.5:7b",
+      "priority": 0
+    }
+  ],
+  "violations": [
+    {
+      "constraint_type": "max_steps",
+      "traveler_ids": [
+        "dana"
+      ],
+      "affected_item_ids": [
+        "A-ETH-03"
+      ],
+      "reason": "Stair limit exceeded",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-22",
+          "actual_steps": 40,
+          "maximum_steps": 10,
+          "alternatives": [
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ]
+        }
+      ],
+      "suggested_resolution": "Choose an eligible venue or subgroup"
+    },
+    {
+      "constraint_type": "max_steps",
+      "traveler_ids": [
+        "dana"
+      ],
+      "affected_item_ids": [
+        "A-ETH-03"
+      ],
+      "reason": "Stair limit exceeded",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-23",
+          "actual_steps": 40,
+          "maximum_steps": 10,
+          "alternatives": [
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ]
+        }
+      ],
+      "suggested_resolution": "Choose an eligible venue or subgroup"
+    },
+    {
+      "constraint_type": "max_steps",
+      "traveler_ids": [
+        "dana"
+      ],
+      "affected_item_ids": [
+        "A-ETH-03"
+      ],
+      "reason": "Stair limit exceeded",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-24",
+          "actual_steps": 40,
+          "maximum_steps": 10,
+          "alternatives": [
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ]
+        }
+      ],
+      "suggested_resolution": "Choose an eligible venue or subgroup"
+    },
+    {
+      "constraint_type": "max_steps",
+      "traveler_ids": [
+        "dana"
+      ],
+      "affected_item_ids": [
+        "A-ETH-03"
+      ],
+      "reason": "Stair limit exceeded",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-25",
+          "actual_steps": 40,
+          "maximum_steps": 10,
+          "alternatives": [
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ]
+        }
+      ],
+      "suggested_resolution": "Choose an eligible venue or subgroup"
+    }
+  ],
+  "recommendations": [
+    "Choose an eligible venue or subgroup",
+    "Check A-ETH-01 for dana as a substitute for A-ETH-03",
+    "Check A-ETH-02 for dana as a substitute for A-ETH-03",
+    "Check A-ETH-04 for dana as a substitute for A-ETH-03",
+    "Check A-ETH-05 for dana as a substitute for A-ETH-03",
+    "Check A-ETH-06 for dana as a substitute for A-ETH-03",
+    "Check A-ETH-07 for dana as a substitute for A-ETH-03",
+    "Check A-ETH-08 for dana as a substitute for A-ETH-03",
+    "Check A-ETH-09 for dana as a substitute for A-ETH-03",
+    "Check A-ETH-10 for dana as a substitute for A-ETH-03"
+  ],
+  "proposal": null
+}

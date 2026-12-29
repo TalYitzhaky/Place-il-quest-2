@@ -1,0 +1,309 @@
+{
+  "agent": "itinerary",
+  "request_id": "retime-2",
+  "scenario_id": "s1",
+  "candidate_id": "ETH-a",
+  "plan_version": 2,
+  "round": 2,
+  "task": "revise",
+  "input_refs": [
+    "scenario",
+    "rules",
+    "transport",
+    "hotels",
+    "activities",
+    "plan"
+  ],
+  "destination": "ETH",
+  "relaxes": [],
+  "feedback": [
+    {
+      "constraint_type": "hours",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "affected_item_ids": [
+        "A-ETH-04"
+      ],
+      "reason": "Closed or invalid start",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-10",
+          "open": "17:00",
+          "close": "19:00",
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "notes": ""
+        }
+      ],
+      "suggested_resolution": "Use operating hours"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "noa"
+      ],
+      "affected_item_ids": [
+        "A-ETH-07"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-11",
+          "bound_minutes": 960
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "dana"
+      ],
+      "affected_item_ids": [
+        "A-ETH-07"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-11",
+          "bound_minutes": 960
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "itai"
+      ],
+      "affected_item_ids": [
+        "A-ETH-07"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-11",
+          "bound_minutes": 960
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "ran"
+      ],
+      "affected_item_ids": [
+        "A-ETH-07"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-11",
+          "bound_minutes": 960
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "yael"
+      ],
+      "affected_item_ids": [
+        "A-ETH-07"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-11",
+          "bound_minutes": 960
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    }
+  ],
+  "plan": {
+    "scenario_id": "s1",
+    "destination": "ETH",
+    "status": "feasible",
+    "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-ETH-F1",
+        "date": "2027-03-07",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "transport_id": "T-ETH-R2",
+        "date": "2027-03-11",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-ETH-1",
+        "check_in": "2027-03-07",
+        "check_out": "2027-03-11",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "dana"
+            ]
+          },
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "itai",
+              "ran"
+            ]
+          },
+          {
+            "room_type": "single",
+            "traveler_ids": [
+              "yael"
+            ]
+          }
+        ]
+      }
+    ],
+    "documents": [],
+    "days": [
+      {
+        "date": "2027-03-07",
+        "items": [
+          {
+            "activity_id": "A-ETH-01",
+            "start": "14:00",
+            "end": "17:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "items": [
+          {
+            "activity_id": "A-ETH-02",
+            "start": "08:00",
+            "end": "13:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "items": [
+          {
+            "activity_id": "A-ETH-03",
+            "start": "10:00",
+            "end": "12:00",
+            "traveler_ids": [
+              "noa",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-03-10",
+        "items": [
+          {
+            "activity_id": "A-ETH-04",
+            "start": "17:30",
+            "end": "19:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-03-11",
+        "items": [
+          {
+            "activity_id": "A-ETH-07",
+            "start": "20:30",
+            "end": "23:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      }
+    ],
+    "tradeoffs": [],
+    "budget": {
+      "total": 15155,
+      "by_category": {
+        "transport": 2800,
+        "lodging": 9600,
+        "activities": 2755,
+        "documents": 0,
+        "local_transport": 0
+      }
+    }
+  },
+  "context": {
+    "scope": "activity_times"
+  }
+}

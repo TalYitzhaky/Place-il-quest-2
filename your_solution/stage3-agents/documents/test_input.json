@@ -1,0 +1,21 @@
+{
+  "agent": "documents",
+  "request_id": "test-documents",
+  "scenario_id": "s4",
+  "candidate_id": "ATH-a",
+  "plan_version": 0,
+  "round": 1,
+  "task": "analyze",
+  "input_refs": [
+    "scenario",
+    "rules",
+    "transport",
+    "hotels",
+    "activities"
+  ],
+  "destination": "ATH",
+  "relaxes": [],
+  "feedback": [],
+  "plan": null,
+  "context": {}
+}

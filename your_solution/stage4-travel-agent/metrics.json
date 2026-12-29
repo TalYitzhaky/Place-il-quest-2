@@ -1,0 +1,181 @@
+{
+  "s1": {
+    "run": "20261229T194059664513Z-s1",
+    "rounds": 1,
+    "status": "feasible",
+    "seconds": 50.15599999995902,
+    "calls": [
+      {
+        "agent": "documents",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 16.844
+      },
+      {
+        "agent": "budget",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 7.281
+      },
+      {
+        "agent": "accessibility",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 8.406
+      },
+      {
+        "agent": "travel_agent",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 10.032
+      },
+      {
+        "agent": "itinerary",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 7.437
+      }
+    ]
+  },
+  "s2": {
+    "run": "20261229T194149831098Z-s2",
+    "rounds": 1,
+    "status": "feasible",
+    "seconds": 27.188000000081956,
+    "calls": [
+      {
+        "agent": "documents",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 2.938
+      },
+      {
+        "agent": "budget",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 3.703
+      },
+      {
+        "agent": "accessibility",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 4.297
+      },
+      {
+        "agent": "travel_agent",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 9.406
+      },
+      {
+        "agent": "itinerary",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 6.64
+      }
+    ]
+  },
+  "s3": {
+    "run": "20261229T194217022366Z-s3",
+    "rounds": 1,
+    "status": "feasible",
+    "seconds": 56.234999999869615,
+    "calls": [
+      {
+        "agent": "documents",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 7.344
+      },
+      {
+        "agent": "budget",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 6.796
+      },
+      {
+        "agent": "accessibility",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 12.0
+      },
+      {
+        "agent": "travel_agent",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 11.391
+      },
+      {
+        "agent": "itinerary",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 18.031
+      }
+    ]
+  },
+  "s4": {
+    "run": "20261229T194705381587Z-s4",
+    "rounds": 1,
+    "status": "infeasible",
+    "seconds": 25.546000000089407,
+    "calls": [
+      {
+        "agent": "documents",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 1.094
+      },
+      {
+        "agent": "budget",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 1.141
+      },
+      {
+        "agent": "accessibility",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 1.156
+      },
+      {
+        "agent": "travel_agent",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 12.875
+      },
+      {
+        "agent": "itinerary",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 3.672
+      },
+      {
+        "agent": "itinerary",
+        "provider": "ollama",
+        "requested": "qwen2.5:7b",
+        "actual": "qwen2.5:7b",
+        "seconds": 5.375
+      }
+    ]
+  }
+}

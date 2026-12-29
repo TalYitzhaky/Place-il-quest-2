@@ -1,0 +1,2 @@
+langgraph==0.2.76
+jsonschema==4.25.1

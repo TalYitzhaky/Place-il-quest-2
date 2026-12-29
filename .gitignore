@@ -4,3 +4,9 @@ venv/
 .venv/
 __pycache__/
 .DS_Store
+.ruff_cache/
+.pytest_cache/
+*.pyc
+*.gguf
+.ollama/
+your_solution/stage4-travel-agent/diagnostics/

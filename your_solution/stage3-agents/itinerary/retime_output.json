@@ -1,0 +1,308 @@
+{
+  "agent": "itinerary",
+  "request_id": "retime-2",
+  "candidate_id": "ETH-a",
+  "plan_version": 2,
+  "status": "approved",
+  "findings": [
+    {
+      "task": "revise",
+      "destination": "ETH",
+      "results": {
+        "eligible": {
+          "noa": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "dana": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "itai": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "ran": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "yael": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ]
+        },
+        "limits": {
+          "noa": null,
+          "dana": 10,
+          "itai": null,
+          "ran": null,
+          "yael": null
+        },
+        "preferences": {
+          "noa": [],
+          "dana": [],
+          "itai": [],
+          "ran": [],
+          "yael": []
+        },
+        "required_expiry": null,
+        "fees_per_person": {},
+        "documents": {},
+        "services": {
+          "outbound": [
+            "T-ETH-F1",
+            "T-ETH-F2",
+            "T-ETH-B1"
+          ],
+          "return": [
+            "T-ETH-R1",
+            "T-ETH-R2",
+            "T-ETH-B2"
+          ]
+        },
+        "total": 15155,
+        "by_category": {
+          "transport": 2800,
+          "lodging": 9600,
+          "activities": 2755,
+          "documents": 0,
+          "local_transport": 0
+        },
+        "per_traveler": {
+          "noa": 2930,
+          "dana": 2835,
+          "itai": 2930,
+          "ran": 2930,
+          "yael": 3530
+        },
+        "remaining": 22845,
+        "personal_remaining": {
+          "noa": null,
+          "dana": null,
+          "itai": null,
+          "ran": 5070,
+          "yael": null
+        }
+      }
+    },
+    {
+      "model": "qwen2.5:7b"
+    }
+  ],
+  "violations": [],
+  "recommendations": [],
+  "proposal": {
+    "scenario_id": "s1",
+    "destination": "ETH",
+    "status": "feasible",
+    "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+    ],
+    "transport": [
+      {
+        "transport_id": "T-ETH-F1",
+        "date": "2027-03-07",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      },
+      {
+        "transport_id": "T-ETH-R2",
+        "date": "2027-03-11",
+        "traveler_ids": [
+          "noa",
+          "dana",
+          "itai",
+          "ran",
+          "yael"
+        ]
+      }
+    ],
+    "lodging": [
+      {
+        "hotel_id": "H-ETH-1",
+        "check_in": "2027-03-07",
+        "check_out": "2027-03-11",
+        "rooms": [
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "noa",
+              "dana"
+            ]
+          },
+          {
+            "room_type": "double",
+            "traveler_ids": [
+              "itai",
+              "ran"
+            ]
+          },
+          {
+            "room_type": "single",
+            "traveler_ids": [
+              "yael"
+            ]
+          }
+        ]
+      }
+    ],
+    "documents": [],
+    "days": [
+      {
+        "date": "2027-03-07",
+        "items": [
+          {
+            "activity_id": "A-ETH-01",
+            "start": "14:00",
+            "end": "17:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "activity_id": "A-ETH-04",
+            "start": "17:00",
+            "end": "19:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-03-08",
+        "items": [
+          {
+            "activity_id": "A-ETH-02",
+            "start": "08:00",
+            "end": "13:00",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          },
+          {
+            "activity_id": "A-ETH-07",
+            "start": "20:30",
+            "end": "23:30",
+            "traveler_ids": [
+              "noa",
+              "dana",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-03-09",
+        "items": [
+          {
+            "activity_id": "A-ETH-03",
+            "start": "10:00",
+            "end": "12:00",
+            "traveler_ids": [
+              "noa",
+              "itai",
+              "ran",
+              "yael"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2027-03-10",
+        "items": []
+      },
+      {
+        "date": "2027-03-11",
+        "items": []
+      }
+    ],
+    "tradeoffs": [],
+    "budget": {
+      "total": 15155,
+      "by_category": {
+        "transport": 2800,
+        "lodging": 9600,
+        "activities": 2755,
+        "documents": 0,
+        "local_transport": 0
+      }
+    }
+  }
+}

@@ -1,79 +1,39 @@
-# The Trip Quest: מתחילים כאן
+# Trip Quest — תכנון טיול קבוצתי
 
-ברוכים הבאים. הריפו הזה מכיל הכול מה שצריך כדי לבנות ולהגיש את האתגר. כדי לא ללכת לאיבוד, הנה הדרך בקצרה.
+מערכת Python ו־LangGraph עם מתאם וארבעה מומחים לתקציב, מסמכים, נגישות ומסלול. עובדות הנסיעה מגיעות מקובצי האתגר בלבד. ההרצות המצורפות השתמשו ב־Ollama עם `qwen2.5:7b`.
 
-## איפה מתחילים? (5 צעדים)
+[שלב 1](your_solution/stage1-single-agent/README.md) · [תכנון הצוות](your_solution/stage2-team-design/roles.md) · [המומחים](your_solution/stage3-agents/README.md) · [המתאם](your_solution/stage4-travel-agent/travel-agent.md) · [השוואת תוצאות](your_solution/stage4-travel-agent/evaluation.md) · [קובצי הגשה](your_solution/outputs/)
 
-1. **קוראים את התרחיש.** פותחים את `instructions_and_data/scenarios/s1.json` (ההסבר בתוך `instructions_and_data/scenarios/README.md`) ומבינים מי המטיילים, מה התקציב ומה התאריכים.
-2. **מציצים בעולם הנסיעות.** פותחים את `instructions_and_data/data/` (הסבר בתוך `instructions_and_data/data/README.md`). זה כל מה שמותר לסוכנים שלכם להשתמש בו.
-3. **רואים איך נראה פלט תקין.** פותחים את `instructions_and_data/output-format/example_trip_plan.json`. זו תוכנית מלאה לתרחיש דוגמה (לא אחד מארבעת התרחישים), כדי שתבינו איזה קובץ צריך להחזיר.
-4. **בונים לפי ארבעת השלבים** (מפורט למטה), ושומרים את העבודה בתיקיות `your_solution/stage1` עד `stage4`.
-5. **מריצים את הצוות על ארבעת התרחישים, ובודקים.** התוצרים נכנסים ל-`your_solution/outputs/`, ומריצים `python3 instructions_and_data/selfValidationTool/validate.py` לפני ההגשה.
+## התקנה והרצה משורש המאגר
 
-> לא צריך להבין כל קובץ כדי להתחיל. מספיק לקרוא את `instructions_and_data/scenarios/s1.json`, את `instructions_and_data/output-format/README.md` ולהתחיל לשחק עם סוכן אחד.
-
-## מה יש בכל תיקייה
-
-כל מה שאנחנו נותנים נמצא ב-`instructions_and_data/`. כל מה שאתם כותבים נמצא ב-`your_solution/`.
-
-| תיקייה | מה זה | מי כותב בה |
-|---|---|---|
-| `instructions_and_data/scenarios/` | ארבעת התרחישים: מי המטיילים, התקציב והתאריכים. זה הקלט של הצוות שלכם | אנחנו (רק קוראים) |
-| `instructions_and_data/data/` | עולם הנסיעות: טיסות, מלונות, פעילויות וחוקים. המקור היחיד לעובדות | אנחנו (רק קוראים) |
-| `instructions_and_data/output-format/` | איך נראה הקובץ שהצוות שלכם מחזיר, ודוגמה אחת מלאה | אנחנו (רק קוראים) |
-| `instructions_and_data/selfValidationTool/validate.py` | בודק עצמי: בודק את התוצרים שלכם לפני ההגשה | אנחנו (מריצים) |
-| `your_solution/stage1-single-agent/` | שלב 1: הסוכן היחיד ויומן הכשלים | אתם |
-| `your_solution/stage2-team-design/` | שלב 2: תכנון הצוות | אתם |
-| `your_solution/stage3-agents/` | שלב 3: הגדרה ובדיקה לכל סוכן | אתם |
-| `your_solution/stage4-travel-agent/` | שלב 4: סוכן הנסיעות | אתם |
-| `your_solution/outputs/` | התוצרים של ההרצות: תוכנית ויומן ריצה לכל תרחיש | אתם (או הצוות שלכם) |
-| `your_solution/yourProjectCode/` | כל תיקיית הפרויקט שכתבתם, בלי מפתחות | אתם |
-
-## ארבעת השלבים: מה מכניסים לאן
-
-| שלב | מה עושים | מה מגישים בתיקייה |
-|---|---|---|
-| 1. סוכן אחד | סוכן יחיד מקבל תרחיש ומחזיר תוכנית. מריצים על שניים מהתרחישים המוצגים בהמשך, "סוף שבוע עמוס" (`s2`) ו"האותיות הקטנות" (`s3`), ורואים איפה הוא נשבר | `prompt.md`, `failure-log.md` (לפחות 3 כשלים עם ציטוט מהפלט) |
-| 2. תכנון צוות | מחליטים כמה סוכנים ומה התפקיד של כל אחד | דיאגרמה ו-`roles.md` |
-| 3. בניית סוכנים | בונים כל סוכן ובודקים אותו לבד | תיקייה לכל סוכן: `agent.md`, `test_input.json`, `test_output.json` |
-| 4. סוכן הנסיעות | הסוכן הראשי שמנהל את הצוות, והרצה על ארבעת התרחישים | `travel-agent.md`, תרשים זרימה, `rules.md`. והתוצרים ב-`your_solution/outputs/` |
-
-בכל תיקייה של שלב יש `README.md` קצר עם הרשימה המדויקת.
-
-## מה מגישים בסוף
-
-את התיקיות `your_solution/stage1` עד `stage4`, `your_solution/outputs/` ו-`your_solution/yourProjectCode/`, ובנוסף README ראשי משלכם (מחליפים בו את הקובץ הזה) עם כמה שורות: מה בניתם, באיזה כלי ואיך מריצים. את הקישור לריפו שולחים בטופס ההגשה.
-
-## הבודק העצמי
+נבדק ב־Windows עם Python 3.9.6. התקינו Ollama והפעילו את השירות המקומי. צרו סביבה באמצעות `python -m venv .venv`. ב־PowerShell הפעילו `.\.venv\Scripts\Activate.ps1`, וב־Linux הפעילו `source .venv/bin/activate`.
 
 ```bash
-python3 instructions_and_data/selfValidationTool/validate.py
+python -m pip install -r your_solution/yourProjectCode/requirements.txt
+ollama pull qwen2.5:7b
+python your_solution/yourProjectCode/run_travel_agent.py --all --model qwen2.5:7b --verbose
+python your_solution/yourProjectCode/run_travel_agent.py --scenario s2 --model qwen2.5:7b --output-dir local-results
 ```
 
-אחרי שיש קבצים ב-`your_solution/outputs/`, הוא אומר מה עבר ומה נכשל, בעברית ועם הסבר. הוא בודק עובדות (תקציב, דרכונים, מדרגות, שעות פתיחה, מזהים שלא קיימים ועוד), ולא איכות של פרומפטים או נימוקים. הוא גם לא אומר אם תרחיש ניתן לפתרון. את זה הצוות שלכם צריך להבין.
+הפרמטרים `--server` ו־`--timeout` קובעים את כתובת Ollama ואת זמן ההמתנה בשניות לקריאה. ברירת המחדל היא `http://127.0.0.1:11434` ו־900 שניות. להגדרה קבועה העתיקו את [קובץ הדוגמה](your_solution/yourProjectCode/.env.example) אל `.env` באותה תיקייה. הגדירו `LLM_PROVIDER=ollama` ו־`LLM_MODEL=qwen2.5:7b`. ללא בחירת מודל נשמרת ברירת המחדל של שלב 1, `qwen2.5:14b`. משתני הסביבה גוברים על הקובץ. אין להכניס מפתח למאגר.
 
-## git בקצרה
+הרצה מוצלחת מחליפה את צמד קובצי התרחיש בתיקיית הפלט. שגיאה או חיפוש ללא הכרעה מחזירים קוד 1 ומשאירים תוצרים קודמים במקומם. שמרו ניסויים בתיקייה נפרדת. בקשות, תשובות גולמיות, גרסאות ומדדים נשמרים מקומית תחת `your_solution/stage4-travel-agent/diagnostics/`.
+
+## מומחים, בדיקות ואימות
 
 ```bash
-git clone https://github.com/liraz-place-il/QuestAcademy-Agents.git
-cd QuestAcademy-Agents
-# עובדים, ואז:
-git add .
-git commit -m "מה עשיתי"
-git push
+python your_solution/yourProjectCode/specialists.py budget
+python your_solution/yourProjectCode/specialists.py documents
+python your_solution/yourProjectCode/specialists.py accessibility
+python your_solution/yourProjectCode/specialists.py itinerary
+python -m unittest discover -s your_solution/yourProjectCode -v
+python instructions_and_data/selfValidationTool/validate.py
 ```
 
-הריפו שלכם חייב להיות ציבורי (Public), ולכן אסור להעלות מפתחות API או פרטים אישיים. קובץ `.env` נשאר מקומי. מעלים רק `.env.example` עם שמות המפתחות, בלי הערכים.
-אפשר לעשות commit גם אחרי תאריך הסגירה. נבדוק את הגרסה האחרונה, ואם היא אחרי הסגירה זה יצוין בפידבק.
-
-## תוכן ה-README שלכם
-
-כשמחליפים את הקובץ הזה, שימו: מה בניתם, באיזה כלי ומודל, ואיך מריצים (3 עד 5 שורות).
-
----
+דוגמאות המומחים מכילות פסילות מכוונות ומחזירות קוד 2 בעת וטו. אפשר להוסיף `--tools-only` לבדיקה מקומית. בדיקות היחידה אינן דורשות Ollama. אם פלט הבודק ב־Windows נתקל בשגיאת קידוד, הגדירו ב־PowerShell את `$env:PYTHONIOENCODING="utf-8"` לפני ההרצה.
 
 ## זכויות יוצרים
 
-כל החומרים בריפו זה הם קניינה של **Place IL**. אסור להעתיק או לעשות בהם שימוש מחוץ לאתגר ללא אישור מראש ובכתב מ-Place IL.
+כל החומרים בריפו זה הם קניינה של **Place IL**. אסור להעתיק אותם או להשתמש בהם מחוץ לאתגר ללא אישור מראש ובכתב מ־Place IL.
 
 © Place IL

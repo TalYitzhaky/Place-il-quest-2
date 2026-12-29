@@ -1,0 +1,59 @@
+{
+  "agent": "budget",
+  "request_id": "test-budget",
+  "candidate_id": "LON-a",
+  "plan_version": 0,
+  "status": "rejected",
+  "findings": [
+    {
+      "task": "analyze",
+      "destination": "LON",
+      "results": {
+        "lower_bound": 21305,
+        "fixed_per_person": 3125,
+        "room_floor_per_night": 1420,
+        "group_limit": 17000,
+        "personal_limits": {
+          "noa": null,
+          "dana": null,
+          "itai": null,
+          "ran": 4500,
+          "yael": null
+        }
+      }
+    },
+    {
+      "model": "qwen2.5:7b",
+      "priority": 0
+    }
+  ],
+  "violations": [
+    {
+      "constraint_type": "minimum",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "affected_item_ids": [],
+      "reason": "Budget exceeded",
+      "evidence": [
+        {
+          "destination": "LON",
+          "actual": 21305,
+          "limit": 17000,
+          "difference": 4305
+        }
+      ],
+      "suggested_resolution": "Compare cheaper eligible rooms, tickets or destinations"
+    }
+  ],
+  "recommendations": [
+    "Compare cheaper eligible rooms, tickets or destinations",
+    "Compare other destinations before requesting a higher budget",
+    "Report the minimum shortfall for human review"
+  ],
+  "proposal": null
+}

@@ -20,12 +20,13 @@ def settings():
     return provider, env.get("LLM_MODEL", default), env.get("OPENAI_API_KEY")
 
 
-def chat(provider, model, key, messages, folder):
+def chat(provider, model, key, messages, folder, *, ollama_format="json",
+         server="http://127.0.0.1:11434", timeout=900, predict=8192):
     body = dict(model=model, messages=messages, stream=False)
     headers = {"Content-Type": "application/json"}
     if provider == "ollama":
-        url = "http://127.0.0.1:11434/api/chat"
-        body.update(format="json", options={"num_ctx": 32768, "num_predict": 8192})
+        url = server.rstrip("/") + "/api/chat"
+        body.update(format=ollama_format, options={"num_ctx": 32768, "num_predict": predict})
     elif provider == "openai":
         if not key:
             raise ValueError("Set OPENAI_API_KEY in the environment or .env")
@@ -36,7 +37,7 @@ def chat(provider, model, key, messages, folder):
         raise ValueError("LLM_PROVIDER must be ollama or openai")
     request = Request(url, json.dumps(body).encode(), headers)
     try:
-        with urlopen(request, timeout=900) as response:
+        with urlopen(request, timeout=timeout) as response:
             raw = response.read()
     except HTTPError as exc:
         raise RuntimeError(f"{provider} HTTP {exc.code}: {exc.reason} (check model and access)") from exc

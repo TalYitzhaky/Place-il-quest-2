@@ -1,0 +1,559 @@
+{
+  "agent": "itinerary",
+  "request_id": "test-itinerary",
+  "candidate_id": "ETH-a",
+  "plan_version": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "task": "review",
+      "destination": "ETH",
+      "results": {
+        "eligible": {
+          "noa": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "dana": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "itai": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "ran": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ],
+          "yael": [
+            "H-ETH-1",
+            "H-ETH-2",
+            "H-ETH-3",
+            "A-ETH-01",
+            "A-ETH-02",
+            "A-ETH-03",
+            "A-ETH-04",
+            "A-ETH-05",
+            "A-ETH-06",
+            "A-ETH-07",
+            "A-ETH-08",
+            "A-ETH-09",
+            "A-ETH-10"
+          ]
+        },
+        "limits": {
+          "noa": null,
+          "dana": 10,
+          "itai": null,
+          "ran": null,
+          "yael": null
+        },
+        "preferences": {
+          "noa": [],
+          "dana": [],
+          "itai": [],
+          "ran": [],
+          "yael": []
+        },
+        "required_expiry": null,
+        "fees_per_person": {},
+        "documents": {},
+        "services": {
+          "outbound": [
+            "T-ETH-F1",
+            "T-ETH-F2",
+            "T-ETH-B1"
+          ],
+          "return": [
+            "T-ETH-R1",
+            "T-ETH-R2",
+            "T-ETH-B2"
+          ]
+        },
+        "total": 16600,
+        "by_category": {
+          "transport": 2800,
+          "lodging": 9600,
+          "activities": 4200,
+          "documents": 0,
+          "local_transport": 0
+        },
+        "per_traveler": {
+          "noa": 3065,
+          "dana": 3065,
+          "itai": 4120,
+          "ran": 3285,
+          "yael": 3065
+        },
+        "remaining": 21400,
+        "personal_remaining": {
+          "noa": null,
+          "dana": null,
+          "itai": null,
+          "ran": 4715,
+          "yael": null
+        }
+      }
+    },
+    {
+      "model": "qwen2.5:7b",
+      "priority": 0
+    }
+  ],
+  "violations": [
+    {
+      "constraint_type": "days",
+      "traveler_ids": [],
+      "affected_item_ids": [],
+      "reason": "Expected every date exactly once",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "expected": [
+            "2027-03-07",
+            "2027-03-08",
+            "2027-03-09",
+            "2027-03-10",
+            "2027-03-11"
+          ]
+        }
+      ],
+      "suggested_resolution": "Include all dates"
+    },
+    {
+      "constraint_type": "duration",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "affected_item_ids": [
+        "A-ETH-01"
+      ],
+      "reason": "Too short",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "actual": 120,
+          "minimum": 180
+        }
+      ],
+      "suggested_resolution": "Reserve full duration"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "noa"
+      ],
+      "affected_item_ids": [
+        "A-ETH-01"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-07",
+          "bound_minutes": 535
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "dana"
+      ],
+      "affected_item_ids": [
+        "A-ETH-01"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-07",
+          "bound_minutes": 535
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "itai"
+      ],
+      "affected_item_ids": [
+        "A-ETH-01"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-07",
+          "bound_minutes": 535
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "ran"
+      ],
+      "affected_item_ids": [
+        "A-ETH-01"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-07",
+          "bound_minutes": 535
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "timing",
+      "traveler_ids": [
+        "yael"
+      ],
+      "affected_item_ids": [
+        "A-ETH-01"
+      ],
+      "reason": "Outside travel window",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-07",
+          "bound_minutes": 535
+        }
+      ],
+      "suggested_resolution": "Move activity"
+    },
+    {
+      "constraint_type": "duration",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "affected_item_ids": [
+        "A-ETH-04"
+      ],
+      "reason": "Too short",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "actual": 60,
+          "minimum": 120
+        }
+      ],
+      "suggested_resolution": "Reserve full duration"
+    },
+    {
+      "constraint_type": "duration",
+      "traveler_ids": [
+        "itai"
+      ],
+      "affected_item_ids": [
+        "A-ETH-02"
+      ],
+      "reason": "Too short",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "actual": 180,
+          "minimum": 300
+        }
+      ],
+      "suggested_resolution": "Reserve full duration"
+    },
+    {
+      "constraint_type": "overlap",
+      "traveler_ids": [
+        "itai"
+      ],
+      "affected_item_ids": [
+        "A-ETH-02",
+        "A-ETH-03"
+      ],
+      "reason": "Concurrent assignments",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-08"
+        }
+      ],
+      "suggested_resolution": "Reschedule for this person"
+    },
+    {
+      "constraint_type": "dietary",
+      "traveler_ids": [
+        "itai"
+      ],
+      "affected_item_ids": [
+        "A-ETH-05"
+      ],
+      "reason": "Unsuitable meal",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "vegetarian_ok": false
+        }
+      ],
+      "suggested_resolution": "Choose vegetarian option"
+    },
+    {
+      "constraint_type": "overlap",
+      "traveler_ids": [
+        "itai"
+      ],
+      "affected_item_ids": [
+        "A-ETH-02",
+        "A-ETH-08"
+      ],
+      "reason": "Concurrent assignments",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-08"
+        }
+      ],
+      "suggested_resolution": "Reschedule for this person"
+    },
+    {
+      "constraint_type": "overlap",
+      "traveler_ids": [
+        "itai"
+      ],
+      "affected_item_ids": [
+        "A-ETH-03",
+        "A-ETH-08"
+      ],
+      "reason": "Concurrent assignments",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "date": "2027-03-08"
+        }
+      ],
+      "suggested_resolution": "Reschedule for this person"
+    },
+    {
+      "constraint_type": "duration",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "affected_item_ids": [
+        "A-ETH-07"
+      ],
+      "reason": "Too short",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "actual": 60,
+          "minimum": 180
+        }
+      ],
+      "suggested_resolution": "Reserve full duration"
+    },
+    {
+      "constraint_type": "duration",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "affected_item_ids": [
+        "A-ETH-10"
+      ],
+      "reason": "Too short",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "actual": 90,
+          "minimum": 150
+        }
+      ],
+      "suggested_resolution": "Reserve full duration"
+    },
+    {
+      "constraint_type": "documents",
+      "traveler_ids": [
+        "itai"
+      ],
+      "affected_item_ids": [
+        "DOC-UK-ETA"
+      ],
+      "reason": "Document allocation mismatch",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "required": 0,
+          "actual": 1,
+          "fee": 0
+        }
+      ],
+      "suggested_resolution": "Match destination requirements"
+    },
+    {
+      "constraint_type": "cost",
+      "traveler_ids": [],
+      "affected_item_ids": [],
+      "reason": "Incorrect or missing cost",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "field": "total",
+          "actual": 16600,
+          "reported": 26150,
+          "difference": -9550
+        }
+      ],
+      "suggested_resolution": "Recalculate from bookings"
+    },
+    {
+      "constraint_type": "cost",
+      "traveler_ids": [],
+      "affected_item_ids": [],
+      "reason": "Incorrect or missing cost",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "field": "activities",
+          "actual": 4200,
+          "reported": 9150,
+          "difference": -4950
+        }
+      ],
+      "suggested_resolution": "Recalculate from bookings"
+    },
+    {
+      "constraint_type": "cost",
+      "traveler_ids": [],
+      "affected_item_ids": [],
+      "reason": "Incorrect or missing cost",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "field": "lodging",
+          "actual": 9600,
+          "reported": 8400,
+          "difference": 1200
+        }
+      ],
+      "suggested_resolution": "Recalculate from bookings"
+    },
+    {
+      "constraint_type": "cost",
+      "traveler_ids": [],
+      "affected_item_ids": [],
+      "reason": "Incorrect or missing cost",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "field": "meals",
+          "actual": null,
+          "reported": 0,
+          "difference": 0
+        }
+      ],
+      "suggested_resolution": "Recalculate from bookings"
+    },
+    {
+      "constraint_type": "cost",
+      "traveler_ids": [],
+      "affected_item_ids": [],
+      "reason": "Incorrect or missing cost",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "field": "rooms",
+          "actual": null,
+          "reported": 0,
+          "difference": 0
+        }
+      ],
+      "suggested_resolution": "Recalculate from bookings"
+    },
+    {
+      "constraint_type": "cost",
+      "traveler_ids": [],
+      "affected_item_ids": [],
+      "reason": "Incorrect or missing cost",
+      "evidence": [
+        {
+          "destination": "ETH",
+          "field": "transport",
+          "actual": 2800,
+          "reported": 7600,
+          "difference": -4800
+        }
+      ],
+      "suggested_resolution": "Recalculate from bookings"
+    }
+  ],
+  "recommendations": [
+    "Include all dates",
+    "Reserve full duration",
+    "Move activity",
+    "Reschedule for this person",
+    "Choose vegetarian option",
+    "Match destination requirements",
+    "Recalculate from bookings"
+  ],
+  "proposal": null
+}
